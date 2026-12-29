@@ -25,7 +25,7 @@ jobs:
       - if: always()
         run: pip-audit -r requirements.txt
       - if: always()
-        uses: aquasecurity/trivy-action@0.28.0
+        uses: aquasecurity/trivy-action@v0.36.0
         with:
           image-ref: studio:local
           severity: HIGH,CRITICAL
