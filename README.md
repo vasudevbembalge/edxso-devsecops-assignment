@@ -1,8 +1,8 @@
 ## AI Usage Disclosure
 
-OpenAI ChatGPT and Codex were used to assist with application
-development, Docker configuration, security testing scripts,
-architecture diagrams, documentation and troubleshooting.
+OpenAI ChatGPT Codex was used to assist with application
+development, Dockerfiles and Compose, security testing scripts,
+architecture diagrams, documentation, and troubleshooting.
 
 I independently performed the following activities:
 
