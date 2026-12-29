@@ -1,0 +1,12 @@
+digraph bounds {
+graph [bgcolor="#f2f6fa",pad=.35,nodesep=.5,ranksep=.5]
+node [shape=box style="rounded,filled" color="#153354" fillcolor="#153354" fontcolor=white fontname="Helvetica" margin=".2,.15"]
+edge [fontname="Helvetica" fontsize=11 color="#247e80"]
+client [label="Untrusted browser / agent\nPublic HTML and JS • bearer visible to holder"]
+subgraph cluster_front {label="Loopback only"; gate [label="NGINX • path allowlist + IP throttle\nJS cookie check on home page"]}
+subgraph cluster_back {label="Internal network"; app [label="API • token validation\nOwner filter + ops role + rate cap"]; secret [label="Runtime signing secret"]; secret -> app}
+subgraph cluster_state {label="Shared local data boundary"; db [label="SQLite • private volume\nAll rows accessible to both processes" shape=cylinder]; worker [label="Worker • no network\nLease + attempt check"];worker -> db}
+client -> gate [label="HTTP"]
+gate -> app [label="Allowed routes"]
+app -> db [label="Parameterized SQL"]
+}

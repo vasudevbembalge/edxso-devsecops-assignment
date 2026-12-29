@@ -1,0 +1,47 @@
+﻿{"ts": 1798567116.1274717, "request": "854ebd26811a49f9b201880250a97d70", "job": null, "user": null, "status": 401, "ms": 0.29, "route": "/api/generate"}
+{"ts": 1798567116.1359608, "request": "e18f62b11eec46809659e29351d86725", "job": "5f030b5b6e0748d3abde35f02e019177", "user": 1, "status": 202, "ms": 7.99, "route": "/api/generate"}
+{"ts": 1798567116.1378808, "request": "84f1bc1318cf4ad2a8c1f7e8ed3ffbf9", "job": "5f030b5b6e0748d3abde35f02e019177", "user": 1, "status": 202, "ms": 1.24, "route": "/api/generate"}
+{"ts": 1798567116.140321, "request": "d03b16be7b0a4c01bb6e7192996d61e7", "job": "5f030b5b6e0748d3abde35f02e019177", "user": 1, "status": 200, "ms": 1.31, "route": "/api/jobs/<jid>"}
+{"ts": 1798567116.1423697, "request": "cb06bde87fbd4856b98b42e8615e04bc", "job": null, "user": 2, "status": 404, "ms": 1.22, "route": "/api/jobs/<jid>"}
+{"ts": 1798567116.143042, "request": "87bc438903d746abb9c91df0d0b8648b", "job": null, "user": 2, "status": 403, "ms": 0.21, "route": "/metrics"}
+{"ts": 1798567116.1443794, "request": "4f89e0cf5cb14564929ec8f679cd728e", "job": null, "user": 1, "status": 404, "ms": 0.16, "route": "None"}
+PASS authentication, replay, owner, operator, storage
+before fixture Counter({200: 30}) frame protection False
+{"ts": 1798567116.1547587, "request": "c10af49ee93747868a7f3f237a8d525f", "job": "5f030b5b6e0748d3abde35f02e019177", "user": 1, "status": 200, "ms": 0.8, "route": "/api/jobs/<jid>"}
+{"ts": 1798567116.1582491, "request": "0deb9d9e2d49476584a84c33d968c4f2", "job": "5f030b5b6e0748d3abde35f02e019177", "user": 1, "status": 200, "ms": 0.83, "route": "/api/jobs/<jid>"}
+{"ts": 1798567116.160632, "request": "806e7119c6c941ac9c3cbd0b6111fc15", "job": "5f030b5b6e0748d3abde35f02e019177", "user": 1, "status": 200, "ms": 1.84, "route": "/api/jobs/<jid>"}
+{"ts": 1798567116.1633112, "request": "642823fb1dd9438397673e87e0085975", "job": "5f030b5b6e0748d3abde35f02e019177", "user": 1, "status": 200, "ms": 1.94, "route": "/api/jobs/<jid>"}
+{"ts": 1798567116.1654346, "request": "8fedbd6ea3234d1ba9b65535719902ac", "job": "5f030b5b6e0748d3abde35f02e019177", "user": 1, "status": 200, "ms": 1.3, "route": "/api/jobs/<jid>"}
+{"ts": 1798567116.1671994, "request": "07963cbeee1e41629b6717f3a7d9bdfc", "job": "5f030b5b6e0748d3abde35f02e019177", "user": 1, "status": 200, "ms": 1.09, "route": "/api/jobs/<jid>"}
+{"ts": 1798567116.1685715, "request": "562da7782f4d4de9bf5d4e76b1d3e0b1", "job": "5f030b5b6e0748d3abde35f02e019177", "user": 1, "status": 200, "ms": 0.76, "route": "/api/jobs/<jid>"}
+{"ts": 1798567116.1707156, "request": "b4e7a17a55df4cc890bebe3da785ab23", "job": "5f030b5b6e0748d3abde35f02e019177", "user": 1, "status": 200, "ms": 1.55, "route": "/api/jobs/<jid>"}
+{"ts": 1798567116.172325, "request": "31efe99561cc413399559325a1d68a25", "job": "5f030b5b6e0748d3abde35f02e019177", "user": 1, "status": 200, "ms": 0.92, "route": "/api/jobs/<jid>"}
+{"ts": 1798567116.1739686, "request": "dc1af5dd3b304d8584c79bf622f14344", "job": "5f030b5b6e0748d3abde35f02e019177", "user": 1, "status": 200, "ms": 0.84, "route": "/api/jobs/<jid>"}
+{"ts": 1798567116.1751385, "request": "949f69995daa48b38361e286da7d0e4e", "job": "5f030b5b6e0748d3abde35f02e019177", "user": 1, "status": 200, "ms": 0.66, "route": "/api/jobs/<jid>"}
+{"ts": 1798567116.1762145, "request": "13881ce6ab4e4a14b6132a721087fb93", "job": "5f030b5b6e0748d3abde35f02e019177", "user": 1, "status": 200, "ms": 0.71, "route": "/api/jobs/<jid>"}
+{"ts": 1798567116.17813, "request": "206f5189f8e643f18a712a4726b7785c", "job": "5f030b5b6e0748d3abde35f02e019177", "user": 1, "status": 200, "ms": 1.26, "route": "/api/jobs/<jid>"}
+{"ts": 1798567116.1801038, "request": "5aee0521f3ca40b08c9449b427b6a4a8", "job": "5f030b5b6e0748d3abde35f02e019177", "user": 1, "status": 200, "ms": 1.5, "route": "/api/jobs/<jid>"}
+{"ts": 1798567116.1824794, "request": "9c86e3bbbdb8472999882b62f8c3d483", "job": "5f030b5b6e0748d3abde35f02e019177", "user": 1, "status": 200, "ms": 1.4, "route": "/api/jobs/<jid>"}
+{"ts": 1798567116.1841505, "request": "0341fc48e9ec4e7eab8fad6a817d54c7", "job": "5f030b5b6e0748d3abde35f02e019177", "user": 1, "status": 200, "ms": 1.07, "route": "/api/jobs/<jid>"}
+{"ts": 1798567116.1856213, "request": "4266883cb5464d2990370c670d2aa94f", "job": "5f030b5b6e0748d3abde35f02e019177", "user": 1, "status": 200, "ms": 1.01, "route": "/api/jobs/<jid>"}
+{"ts": 1798567116.1880896, "request": "5f4cf499727042d29ad8eb2f6f2869ca", "job": "5f030b5b6e0748d3abde35f02e019177", "user": 1, "status": 200, "ms": 1.15, "route": "/api/jobs/<jid>"}
+{"ts": 1798567116.1907477, "request": "425f3f1dbc414c90a4dd660b6b37999f", "job": "5f030b5b6e0748d3abde35f02e019177", "user": 1, "status": 200, "ms": 1.9, "route": "/api/jobs/<jid>"}
+{"ts": 1798567116.1936467, "request": "5cb582f4dadb417f9f6cfc4ad9c95e06", "job": "5f030b5b6e0748d3abde35f02e019177", "user": 1, "status": 200, "ms": 2.35, "route": "/api/jobs/<jid>"}
+{"ts": 1798567116.1986985, "request": "95a3bd14df83485ea2ffadba9cd6b040", "job": "5f030b5b6e0748d3abde35f02e019177", "user": 1, "status": 200, "ms": 3.4, "route": "/api/jobs/<jid>"}
+{"ts": 1798567116.2020335, "request": "271e6f27e225493084d7bb7b971d03a8", "job": "5f030b5b6e0748d3abde35f02e019177", "user": 1, "status": 200, "ms": 2.54, "route": "/api/jobs/<jid>"}
+{"ts": 1798567116.2045538, "request": "f24f08a8188b4a91a5d26a7649707f65", "job": "5f030b5b6e0748d3abde35f02e019177", "user": 1, "status": 200, "ms": 1.81, "route": "/api/jobs/<jid>"}
+{"ts": 1798567116.207477, "request": "bc2db230591549c9a926685a4dd01df7", "job": "5f030b5b6e0748d3abde35f02e019177", "user": 1, "status": 200, "ms": 1.7, "route": "/api/jobs/<jid>"}
+{"ts": 1798567116.2104223, "request": "a3706d68f29b4fc498d491628d67492f", "job": "5f030b5b6e0748d3abde35f02e019177", "user": 1, "status": 200, "ms": 0.95, "route": "/api/jobs/<jid>"}
+{"ts": 1798567116.2115293, "request": "e24c873fcca0475e9fc1e8ff149951c3", "job": null, "user": 1, "status": 429, "ms": 0.31, "route": "/api/jobs/<jid>"}
+{"ts": 1798567116.2125485, "request": "520bd21541474292901314f21f36c06b", "job": null, "user": 1, "status": 429, "ms": 0.23, "route": "/api/jobs/<jid>"}
+{"ts": 1798567116.213487, "request": "bdad1a3760fd4d2a95d034704e79d3f1", "job": null, "user": 1, "status": 429, "ms": 0.28, "route": "/api/jobs/<jid>"}
+{"ts": 1798567116.214828, "request": "3139b26f98664e6283697a2e62dd59fd", "job": null, "user": 1, "status": 429, "ms": 0.28, "route": "/api/jobs/<jid>"}
+{"ts": 1798567116.2155988, "request": "8b3efdf4cd1b496586cea9e119aa52e6", "job": null, "user": 1, "status": 429, "ms": 0.21, "route": "/api/jobs/<jid>"}
+after studio Counter({200: 25, 429: 5}) frame protection True
+{"ts": 1798567116.2369978, "job": "5f030b5b6e0748d3abde35f02e019177", "attempt": 1, "state": "stale"}
+{"ts": 1798567116.2450335, "job": "5f030b5b6e0748d3abde35f02e019177", "attempt": 2, "state": "done"}
+{"ts": 1798567116.2457805, "job": "5f030b5b6e0748d3abde35f02e019177", "attempt": 2, "state": "stale"}
+{"ts": 1798567116.2714257, "job": "59a5be92f2c548db85571e47eae64bcb", "attempt": 1, "state": "queued"}
+{"ts": 1798567116.2876801, "job": "59a5be92f2c548db85571e47eae64bcb", "attempt": 2, "state": "queued"}
+{"ts": 1798567116.30114, "job": "59a5be92f2c548db85571e47eae64bcb", "attempt": 3, "state": "failed"}
+PASS lease expiry, stale completion, repeated success, terminal failure, release and credit limit

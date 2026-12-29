@@ -1,0 +1,16 @@
+digraph studio {
+graph [rankdir=LR,bgcolor="#f2f6fa",pad=.35,nodesep=.5,ranksep=.7]
+node [shape=box style="rounded,filled" color="#153354" fillcolor="#153354" fontcolor=white fontname="Helvetica" margin=".2,.15"]
+edge [fontname="Helvetica" fontsize=11 color="#247e80"]
+web [label="Browser\nGenerate + poll"]
+proxy [label="NGINX\nLocal port 8080"]
+api [label="Waitress + Flask\nIdentity and credits"]
+db [label="SQLite WAL\nFIFO jobs + ledger" shape=cylinder]
+worker [label="Python worker\n30 s simulation"]
+ops [label="Operations UI\n3 s refresh" fillcolor="#12736e"]
+web -> proxy -> api
+api -> db [label="reserve / read"]
+worker -> db [label="claim / settle / pulse"]
+ops -> proxy [label="/metrics"]
+api -> ops [label="health + alerts via proxy" style=dashed]
+}

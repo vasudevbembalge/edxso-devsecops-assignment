@@ -1,0 +1,35 @@
+services:
+  api:
+    image: studio:${TAG:-local}
+    build: .
+    environment:
+      SECRET: ${SECRET:?Set SECRET}
+      HOST: 0.0.0.0
+    volumes: [state:/data]
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request; urllib.request.urlopen('http://localhost:8000/')"]
+      interval: 10s
+      timeout: 3s
+      retries: 3
+    networks: [back]
+  worker:
+    image: studio:${TAG:-local}
+    command: ["python","core.py"]
+    volumes: [state:/data]
+    network_mode: none
+    restart: unless-stopped
+    depends_on:
+      api: {condition: service_healthy}
+  edge:
+    image: nginx:alpine
+    ports: ["127.0.0.1:8080:80"]
+    volumes: ["./edge.conf:/etc/nginx/conf.d/default.conf:ro"]
+    networks: [front,back]
+    depends_on:
+      api: {condition: service_healthy}
+networks:
+  front: {}
+  back: {internal: true}
+volumes:
+  state: {}

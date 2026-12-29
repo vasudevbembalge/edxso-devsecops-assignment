@@ -1,0 +1,32 @@
+name: release-checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  gates:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt pip-audit
+      - run: python verify.py
+      - run: docker build -t studio:local .
+      - run: |
+          export SECRET=$(openssl rand -hex 32)
+          docker compose up -d --wait
+          curl --retry 5 --retry-connrefused -fsS -b lab=ready http://localhost:8080/ | grep 'Generation console'
+          docker compose down
+      - if: always()
+        run: docker run --rm -v "$PWD:/src:ro" zricethezav/gitleaks:latest git /src --redact
+      - if: always()
+        run: pip-audit -r requirements.txt
+      - if: always()
+        uses: aquasecurity/trivy-action@0.28.0
+        with:
+          image-ref: studio:local
+          severity: HIGH,CRITICAL
+          exit-code: '1'

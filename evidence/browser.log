@@ -1,0 +1,40 @@
+GET http://127.0.0.1:8000/
+{"ts": 1798560445.0612545, "request": "25551c66df7245b7a078ff99a73a4532", "job": null, "user": null, "status": 200, "ms": 7.81, "route": "/"}
+GET http://127.0.0.1:8000/ui.js
+{"ts": 1798560445.0809739, "request": "461684053d9b4d738852e494767e3871", "job": null, "user": null, "status": 200, "ms": 0.49, "route": "/ui.js"}
+{"ts": 1798560445.1161797, "request": "b47fa0035b8d40e3ae3b5a0e25dea550", "job": null, "user": null, "status": 200, "ms": 0.44, "route": "/"}
+{"ts": 1798560445.12593, "request": "d4c90c948b1146d296606f99233f1591", "job": null, "user": null, "status": 200, "ms": 0.73, "route": "/ui.js"}
+{"ts": 1798560445.2692683, "request": "646af67c9bd04712abe86c4b1975c959", "job": "d02173fa53d94a08a03abf4c25cacc63", "user": 1, "status": 202, "ms": 1.39, "route": "/api/generate"}
+POST http://127.0.0.1:8000/api/generate
+GET http://127.0.0.1:8000/api/jobs/d02173fa53d94a08a03abf4c25cacc63
+{"ts": 1798560445.278626, "request": "e126a8b480164ddc8f992139ef226f84", "job": "d02173fa53d94a08a03abf4c25cacc63", "user": 1, "status": 200, "ms": 3.08, "route": "/api/jobs/<jid>"}
+{"ts": 1798560445.404308, "job": "d02173fa53d94a08a03abf4c25cacc63", "attempt": 1, "state": "running"}
+GET http://127.0.0.1:8000/api/jobs/d02173fa53d94a08a03abf4c25cacc63
+{"ts": 1798560448.2888489, "request": "539b44e9fff544ad8d0db0c3835ed7e0", "job": "d02173fa53d94a08a03abf4c25cacc63", "user": 1, "status": 200, "ms": 1.17, "route": "/api/jobs/<jid>"}
+GET http://127.0.0.1:8000/api/jobs/d02173fa53d94a08a03abf4c25cacc63
+{"ts": 1798560451.2944758, "request": "ef8284f7d32e43319d33c8584041f22c", "job": "d02173fa53d94a08a03abf4c25cacc63", "user": 1, "status": 200, "ms": 1.56, "route": "/api/jobs/<jid>"}
+GET http://127.0.0.1:8000/api/jobs/d02173fa53d94a08a03abf4c25cacc63
+{"ts": 1798560454.303613, "request": "7724a1aa8b474f99a05dce2242dada9e", "job": "d02173fa53d94a08a03abf4c25cacc63", "user": 1, "status": 200, "ms": 1.5, "route": "/api/jobs/<jid>"}
+GET http://127.0.0.1:8000/api/jobs/d02173fa53d94a08a03abf4c25cacc63
+{"ts": 1798560457.3107338, "request": "539b3ef7aa9e44759224fddc66cc1f2f", "job": "d02173fa53d94a08a03abf4c25cacc63", "user": 1, "status": 200, "ms": 1.6, "route": "/api/jobs/<jid>"}
+GET http://127.0.0.1:8000/api/jobs/d02173fa53d94a08a03abf4c25cacc63
+{"ts": 1798560460.3157468, "request": "9bbd229a42d84424975feb885356ec98", "job": "d02173fa53d94a08a03abf4c25cacc63", "user": 1, "status": 200, "ms": 1.0, "route": "/api/jobs/<jid>"}
+{"ts": 1798560463.3201811, "request": "7dcef10e262246ceb42b236161ee58e7", "job": "d02173fa53d94a08a03abf4c25cacc63", "user": 1, "status": 200, "ms": 1.05, "route": "/api/jobs/<jid>"}
+GET http://127.0.0.1:8000/api/jobs/d02173fa53d94a08a03abf4c25cacc63
+{"ts": 1798560466.3424408, "request": "0568aa4311c5493fb3633de66e867512", "job": "d02173fa53d94a08a03abf4c25cacc63", "user": 1, "status": 200, "ms": 2.78, "route": "/api/jobs/<jid>"}
+GET http://127.0.0.1:8000/api/jobs/d02173fa53d94a08a03abf4c25cacc63
+GET http://127.0.0.1:8000/api/jobs/d02173fa53d94a08a03abf4c25cacc63
+{"ts": 1798560469.3480682, "request": "094bda2808a740c7b7db885d1fb8260e", "job": "d02173fa53d94a08a03abf4c25cacc63", "user": 1, "status": 200, "ms": 0.83, "route": "/api/jobs/<jid>"}
+GET http://127.0.0.1:8000/api/jobs/d02173fa53d94a08a03abf4c25cacc63
+{"ts": 1798560472.359175, "request": "c558fe0c0afc4144a970b945523f3fe4", "job": "d02173fa53d94a08a03abf4c25cacc63", "user": 1, "status": 200, "ms": 1.65, "route": "/api/jobs/<jid>"}
+GET http://127.0.0.1:8000/api/jobs/d02173fa53d94a08a03abf4c25cacc63
+{"ts": 1798560475.3655746, "request": "633fc84d22b040df9c1c29f0ed6fd2f0", "job": "d02173fa53d94a08a03abf4c25cacc63", "user": 1, "status": 200, "ms": 1.02, "route": "/api/jobs/<jid>"}
+{"ts": 1798560475.4054112, "job": "d02173fa53d94a08a03abf4c25cacc63", "attempt": 1, "state": "done"}
+GET http://127.0.0.1:8000/api/jobs/d02173fa53d94a08a03abf4c25cacc63
+{"ts": 1798560478.3711007, "request": "eb40b533de70451790d2dfe36328a960", "job": "d02173fa53d94a08a03abf4c25cacc63", "user": 1, "status": 200, "ms": 0.71, "route": "/api/jobs/<jid>"}
+POST http://127.0.0.1:8000/api/generate
+POST http://127.0.0.1:8000/client-error
+{"ts": 1798560478.9640756, "request": "3d3fa0dabd844e01a76bed1b064a3647", "job": null, "user": 1, "status": 502, "ms": 0.17, "route": "/client-error"}
+GET http://127.0.0.1:8000/metrics
+{"ts": 1798560479.5164297, "request": "e5c104f6660c44d9aef468d5a2a16ba0", "job": null, "user": "ops", "status": 200, "ms": 2.32, "route": "/metrics"}
+PASS live completion and browser failure alert
